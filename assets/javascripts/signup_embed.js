@@ -185,7 +185,7 @@ signupFormTemplate += `
     <button type="submit" class="btn btn-lg btn-primary">Sign up</button>
   </div>
 
-  <p class="mt-4 mb-0">To disable or revoke an existing key, <a href="#/deactivate-api-key">begin API key deactivation</a>.</p>
+  <p class="mt-4 mb-0">To disable or revoke an existing key, <a href="${escapeHtml(new URL("#/deactivate-api-key", window.location))}">begin API key deactivation</a>.</p>
 `;
 
 if (recaptchaV2Enabled || recaptchaV3Enabled) {
@@ -848,7 +848,7 @@ router.add("/confirm-deactivation", ({ query }) => {
       });
     },
     onNotFound: () => {
-      formModalBodyEl.innerHTML = `<p>This deactivation link could not be found or has expired. You may <a href="#/deactivate-api-key">begin API key deactivation</a> again.</p>`;
+      formModalBodyEl.innerHTML = `<p>This deactivation link could not be found or has expired. You may <a href="${escapeHtml(new URL("#/deactivate-api-key", window.location))}">begin API key deactivation</a> again.</p>`;
       formModalFooterEl.hidden = false;
     },
     errorIntro: "",
