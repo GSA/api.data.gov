@@ -58,7 +58,7 @@ escape-html/index.js:
     <button type="submit" class="btn btn-lg btn-primary">Sign up</button>
   </div>
 
-  <p class="mt-4 mb-0">To disable or revoke an existing key, <a href="#/deactivate-api-key">begin API key deactivation</a>.</p>
+  <p class="mt-4 mb-0">To disable or revoke an existing key, <a href="${(0,n.default)(new URL("#/deactivate-api-key",window.location))}">begin API key deactivation</a>.</p>
 `,(o||i)&&(s+=`<div class="recaptcha-notice">This site is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply.</div>`),s+=`</form>`,ge=`
   <div id="api_umbrella_form_modal" class="dialog-container" aria-labelledby="api_umbrella_form_modal_title" aria-hidden="true">
     <div class="modal-backdrop show" data-a11y-dialog-hide></div>
@@ -169,4 +169,4 @@ escape-html/index.js:
             <button type="submit" class="btn btn-lg btn-primary">Deactivate this API key</button>
           </div>
         </form>
-      `,u.hidden=!0;const s=c.querySelector("form"),o=s.querySelector("button[type=submit]");s.addEventListener("submit",e=>{G(e,s,o,!1,Ue.bind(null,s,o))})},onNotFound:()=>{c.innerHTML=`<p>This deactivation link could not be found or has expired. You may <a href="#/deactivate-api-key">begin API key deactivation</a> again.</p>`,u.hidden=!1},errorIntro:"",errorOutro:""})}),l.add("*",()=>{d.shown&&d.hide()}),l.run()})()
+      `,u.hidden=!0;const s=c.querySelector("form"),o=s.querySelector("button[type=submit]");s.addEventListener("submit",e=>{G(e,s,o,!1,Ue.bind(null,s,o))})},onNotFound:()=>{c.innerHTML=`<p>This deactivation link could not be found or has expired. You may <a href="${(0,n.default)(new URL("#/deactivate-api-key",window.location))}">begin API key deactivation</a> again.</p>`,u.hidden=!1},errorIntro:"",errorOutro:""})}),l.add("*",()=>{d.shown&&d.hide()}),l.run()})()
