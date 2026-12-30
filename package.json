@@ -9,37 +9,37 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@uswds/uswds": "^3.13.0",
+    "@uswds/uswds": "^3.14.0",
     "a11y-dialog": "^8.1.5",
-    "bootstrap": "^5.3.8",
-    "datatables.net-dt": "^2.3.8",
+    "bootstrap": "^5.3.9",
+    "datatables.net-dt": "^3.1.8",
     "echarts": "^6.1.0",
     "escape-html": "^1.0.3",
     "form-serialize": "^0.7.2",
     "franxx": "^2.0.1",
     "history": "^5.3.0",
-    "ky": "^1.14.3",
+    "ky": "^2.3.0",
     "lodash-es": "^4.18.1",
-    "pinia": "^3.0.4",
-    "vue": "^3.5.40",
-    "vue-router": "^5.2.0"
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
-    "@eslint/compat": "^2.1.0",
+    "@eslint/compat": "^2.1.1",
     "@eslint/js": "^10.0.1",
-    "autoprefixer": "^10.5.4",
-    "eslint": "^10.7.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-simple-import-sort": "^12.1.1",
-    "eslint-plugin-vue": "^10.10.0",
-    "globals": "^17.7.0",
-    "postcss": "^8.5.23",
-    "postcss-cli": "^11.0.1",
-    "postcss-prefixwrap": "^1.58.0",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^17.15.1",
+    "postcss": "^8.5.35",
+    "postcss-cli": "^12.0.0",
+    "postcss-prefixwrap": "^1.60.0",
     "postcss-relative-rem": "^1.0.0",
-    "prettier": "^3.9.6",
+    "prettier": "^3.10.3",
     "prettier-plugin-go-template": "^0.0.15",
-    "vue-eslint-parser": "^10.4.1"
+    "vue-eslint-parser": "^10.5.1"
   },
-  "packageManager": "pnpm@12.8.2+sha512.a5941679663d952c5f0ecc38ba98af98b4dc01b95780354f6894f2f873973cef2f7e2989d7db3ee5393938ae21f62fe06bcdf685d475ddad829a62095d2b8b11"
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0"
 }

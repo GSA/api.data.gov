@@ -37,14 +37,14 @@ body.api-metrics {
         padding-right: 2rem;
       }
 
-      > th.dt-orderable-asc span.dt-column-order,
-      > th.dt-orderable-desc span.dt-column-order,
-      > th.dt-ordering-asc span.dt-column-order,
-      > th.dt-ordering-desc span.dt-column-order,
-      > td.dt-orderable-asc span.dt-column-order,
-      > td.dt-orderable-desc span.dt-column-order,
-      > td.dt-ordering-asc span.dt-column-order,
-      > td.dt-ordering-desc span.dt-column-order {
+      > th.dt-orderable-asc .dt-column-order,
+      > th.dt-orderable-desc .dt-column-order,
+      > th.dt-ordering-asc .dt-column-order,
+      > th.dt-ordering-desc .dt-column-order,
+      > td.dt-orderable-asc .dt-column-order,
+      > td.dt-orderable-desc .dt-column-order,
+      > td.dt-ordering-asc .dt-column-order,
+      > td.dt-ordering-desc .dt-column-order {
         display: block;
         width: 1.5rem;
         height: 1.5rem;
@@ -57,13 +57,13 @@ body.api-metrics {
         }
       }
 
-      > th.dt-ordering-desc span.dt-column-order:after,
-      > td.dt-ordering-desc span.dt-column-order:after {
+      > th.dt-ordering-desc .dt-column-order:after,
+      > td.dt-ordering-desc .dt-column-order:after {
         content: url('data:image/svg+xml; utf8, <svg class="usa-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g class="descending"><path d="M17 17L15.59 15.59L12.9999 18.17V2H10.9999V18.17L8.41 15.58L7 17L11.9999 22L17 17Z"></path></g></svg>');
       }
 
-      > th.dt-ordering-asc span.dt-column-order:after,
-      > td.dt-ordering-asc span.dt-column-order:after {
+      > th.dt-ordering-asc .dt-column-order:after,
+      > td.dt-ordering-asc .dt-column-order:after {
         content: url('data:image/svg+xml; utf8, <svg class="usa-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g class="ascending"><path transform="rotate(180, 12, 12)" d="M17 17L15.59 15.59L12.9999 18.17V2H10.9999V18.17L8.41 15.58L7 17L11.9999 22L17 17Z"></path></g></svg>');
       }
     }
